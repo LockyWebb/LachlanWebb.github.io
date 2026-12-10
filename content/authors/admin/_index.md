@@ -51,7 +51,7 @@ education:
 # Skills
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
 skills:
-  - name: Technical
+  - name: Coding Languages
     items:
       - name: R
         description: ''
@@ -63,11 +63,33 @@ skills:
         percent: 75
         icon: ''
         icon_pack: ''
+      - name: python
+        description: ''
+        percent: 50
+        icon: 'python'
+        icon_pack: 'devicon'
       - name: latex
         description: ''
         percent: 45
         icon: overleaf
         icon_pack: ai
+  - name: Skills
+    items:
+      - name: Biostatistics
+        description: ''
+        percent: 85
+        icon: ''
+        icon_pack: ''
+      - name: Mathematical Modelling
+        description: ''
+        percent: 75
+        icon: ''
+        icon_pack: ''
+      - name: Scientific Communicaton
+        description: ''
+        percent: 45
+        icon: ''
+        icon_pack: ''
   - name: Hobbies
     color: '#eeac02'
     color_border: '#f0bf23'
