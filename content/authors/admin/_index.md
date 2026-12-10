@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Dr Lachlan Webb
+title: Lachlan Webb
 
 # Name pronunciation (optional)
 name_pronunciation: ''
@@ -183,5 +183,5 @@ social:
 highlight_name: true
 ---
 
-Lachlan Webb is a biostatistician and computational neuroscientist with a PhD in applied mathematics. He has been involved in research across a number of disciplines, including: antimalarial clinical trials, the neurodevelopment of sleep in human infancy and childhood, and stimulation theraputics for mental health disorders. 
+Lachlan Webb is a biostatistician and computational neuroscientist with a PhD in applied mathematics and computational neuroscience. They have been a consultant biostatistician in the QIMR Berghofer Statistics Unit since 2017, and had active involvement in research across a number of disciplines, including: antimalarial clinical trials, the neurodevelopment of sleep in human infancy and childhood, and stimulation theraputics for mental health disorders. 
 {style="text-align: justify;"}

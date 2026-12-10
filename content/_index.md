@@ -62,6 +62,14 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Biostatistician - Statistics Unit
+          company: QIMR Berghofer
+          company_url: ''
+          company_logo: ''
+          location: Brisbane, Australia
+          date_start: '2017-06-01'
+          date_end: ''
+          description: Consultant and collaborative biostatistician.
         - title: Research Officer
           company: QIMR Berghofer - Clinical Brain Networks
           company_url: ''
@@ -96,14 +104,6 @@ sections:
               * Sleep modelling
               * Neural mass model
               * Sleep neurodevelopment over infancy
-        - title: Biostatistician - Statistics Unit
-          company: QIMR Berghofer
-          company_url: ''
-          company_logo: ''
-          location: Brisbane, Australia
-          date_start: '2017-06-01'
-          date_end: ''
-          description: Consultant and collaborative biostatistician.
     design:
       columns: '2'
   # - block: accomplishments
