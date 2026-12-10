@@ -17,11 +17,11 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Biostatistician and Computational Neuroscientist 
+role: Biostatistician and Applied Mathematician 
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: QIMR Berghofer Medical Research Institute
+  - name: QIMR Berghofer
     url: https://www.qimrberghofer.edu.au/
 
 # Short bio (displayed in user profile at end of posts)
@@ -122,5 +122,5 @@ social:
 highlight_name: true
 ---
 
-Lachlan Webb is a biostatistician and computational neuroscientist (PhD submitted). He has been involved in research across a number of disciplines, including: antimalarial clinical trials, the neurodevelopment of sleep in human infancy and childhood, and stimulation theraputics for mental health disorders. 
+Lachlan Webb is a biostatistician and computational neuroscientist with a PhD in applied mathematics. He has been involved in research across a number of disciplines, including: antimalarial clinical trials, the neurodevelopment of sleep in human infancy and childhood, and stimulation theraputics for mental health disorders. 
 {style="text-align: justify;"}
