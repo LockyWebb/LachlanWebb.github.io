@@ -61,35 +61,52 @@ skills:
       - name: Matlab
         description: ''
         percent: 75
-        icon: ''
-        icon_pack: ''
+        icon: 'code'
+        icon_pack: 'fas'
+      - name: Stain
+        description: ''
+        percent: 85
+        icon: 'code'
+        icon_pack: 'fas'
       - name: python
         description: ''
-        percent: 50
+        percent: 45
         icon: 'python'
-        icon_pack: 'devicon'
+        icon_pack: 'fab'
       - name: latex
         description: ''
         percent: 45
         icon: overleaf
         icon_pack: ai
   - name: Skills
+    color: '#9370db'
+    color_border: '#8E4585'
     items:
       - name: Biostatistics
         description: ''
-        percent: 85
-        icon: ''
-        icon_pack: ''
+        percent: 90
+        icon: 'chart-line'
+        icon_pack: 'fas'
       - name: Mathematical Modelling
         description: ''
         percent: 75
-        icon: ''
-        icon_pack: ''
-      - name: Scientific Communicaton
+        icon: 'function'
+        icon_pack: 'fas'
+      - name: Scientific Communicaton - Manuscripts, Reports & Presentations
         description: ''
-        percent: 45
-        icon: ''
+        percent: 85
+        icon: 'keyboard'
+        icon_pack: 'fas'
+      - name: Teaching - Developing & Workshops 
+        description: ''
+        percent: 70
+        icon: 'person-chalkboard'
         icon_pack: ''
+      - name: Consulting
+        description: ''
+        percent: 75
+        icon: 'people-group'
+        icon_pack: 'fas'
   - name: Hobbies
     color: '#eeac02'
     color_border: '#f0bf23'
