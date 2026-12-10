@@ -57,39 +57,39 @@ skills:
     items:
       - name: Biostatistics
         description: ''
-        percent: 90
+        percent: 100
         icon: 'chart-line'
         icon_pack: 'fas'
       - name: Mathematical Modelling
         description: ''
-        percent: 75
+        percent: 100
         icon: 'wave-square'
         icon_pack: 'fas'
       - name: Scientific Communicaton - Manuscripts, Reports & Presentations
         description: ''
-        percent: 85
+        percent: 100
         icon: 'keyboard'
         icon_pack: 'fas'
       - name: Teaching - Developing & Workshops 
         description: ''
-        percent: 70
+        percent: 100
         icon: 'person-chalkboard'
         icon_pack: ''
       - name: Consulting
         description: ''
-        percent: 75
+        percent: 80
         icon: 'people-group'
         icon_pack: 'fas'
   - name: Coding Languages
     items:
       - name: R
         description: ''
-        percent: 85
+        percent: 100
         icon: r-project
         icon_pack: fab
       - name: Matlab
         description: ''
-        percent: 75
+        percent: 80
         icon: 'code'
         icon_pack: 'fas'
       - name: Stan
@@ -99,12 +99,12 @@ skills:
         icon_pack: 'fas'
       - name: python
         description: ''
-        percent: 45
+        percent: 50
         icon: 'python'
         icon_pack: 'fab'
       - name: latex
         description: ''
-        percent: 45
+        percent: 50
         icon: overleaf
         icon_pack: ai
   - name: Miscellaneous
@@ -118,12 +118,12 @@ skills:
         icon_pack: fas
       - name: Student Supervision
         description: ''
-        percent: 10
+        percent: 100
         icon: user
         icon_pack: fas
       - name: Project Management
         description: ''
-        percent: 80
+        percent: 100
         icon: people-group
         icon_pack: fas
   #- name: Hobbies

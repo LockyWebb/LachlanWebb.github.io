@@ -69,7 +69,20 @@ sections:
           location: Brisbane, Australia
           date_start: '2024-06-08'
           date_end: ''
-          description: Postdoctoral Researcher 
+          description: |2-
+              Postdoctoral Researcher:
+
+              * Cinical Trial Involvement
+              * Spatial Gradient Analysis
+              * Neuromodulation 
+        - title: Research Assistant
+          company: QIMR Berghofer - Clinical Brain Networks
+          company_url: ''
+          company_log: ''
+          location: Brisbane, Australia
+          date_start: '2024-01-01'
+          date_end: '2024-06-08'
+          description: Research assistant awaiting PhD conferral 
         - title: PhD student - Brain Modelling Group
           company: QIMR Berghofer 
           company_url: ''
@@ -245,7 +258,7 @@ sections:
       text: |-
         Feel free to contact me. Always happy to talk about my work or discuss possible collaborations.
       # Contact (add or remove contact options as necessary)
-      email: lockywebb@hotmail.com
+      email: Lachlan.Webb@qimrb.edu.au
       phone: ''
       appointment_url: ''
       address:
