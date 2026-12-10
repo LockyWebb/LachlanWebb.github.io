@@ -51,34 +51,7 @@ education:
 # Skills
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
 skills:
-  - name: Coding Languages
-    items:
-      - name: R
-        description: ''
-        percent: 85
-        icon: r-project
-        icon_pack: fab
-      - name: Matlab
-        description: ''
-        percent: 75
-        icon: 'code'
-        icon_pack: 'fas'
-      - name: Stain
-        description: ''
-        percent: 85
-        icon: 'code'
-        icon_pack: 'fas'
-      - name: python
-        description: ''
-        percent: 45
-        icon: 'python'
-        icon_pack: 'fab'
-      - name: latex
-        description: ''
-        percent: 45
-        icon: overleaf
-        icon_pack: ai
-  - name: Skills
+  - name: Areas
     color: '#9370db'
     color_border: '#8E4585'
     items:
@@ -90,7 +63,7 @@ skills:
       - name: Mathematical Modelling
         description: ''
         percent: 75
-        icon: 'function'
+        icon: 'wave-square'
         icon_pack: 'fas'
       - name: Scientific Communicaton - Manuscripts, Reports & Presentations
         description: ''
@@ -107,25 +80,71 @@ skills:
         percent: 75
         icon: 'people-group'
         icon_pack: 'fas'
-  - name: Hobbies
+  - name: Coding Languages
+    items:
+      - name: R
+        description: ''
+        percent: 85
+        icon: r-project
+        icon_pack: fab
+      - name: Matlab
+        description: ''
+        percent: 75
+        icon: 'code'
+        icon_pack: 'fas'
+      - name: Stan
+        description: ''
+        percent: 80
+        icon: 'code'
+        icon_pack: 'fas'
+      - name: python
+        description: ''
+        percent: 45
+        icon: 'python'
+        icon_pack: 'fab'
+      - name: latex
+        description: ''
+        percent: 45
+        icon: overleaf
+        icon_pack: ai
+  - name: Miscellaneous
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Reading (sci-fi and fantasy)
+      - name: Good Clinical Practices (GCP) Trained
         description: ''
-        percent: 80
-        icon: book
+        percent: 100
+        icon: file-medical
         icon_pack: fas
-      - name: Gym
+      - name: Student Supervision
         description: ''
         percent: 10
-        icon: dumbbell
+        icon: user
         icon_pack: fas
-      - name: Netflix
+      - name: Project Management
         description: ''
         percent: 80
-        icon: film
+        icon: people-group
         icon_pack: fas
+  #- name: Hobbies
+  #  color: '#eeac02'
+  #  color_border: '#f0bf23'
+  #  items:
+  #    - name: Reading (sci-fi and fantasy)
+  #      description: ''
+  #      percent: 80
+  #      icon: book
+  #      icon_pack: fas
+  #    - name: Gym
+  #      description: ''
+  #      percent: 10
+  #      icon: dumbbell
+  #      icon_pack: fas
+  #    - name: Netflix
+  #      description: ''
+  #      percent: 80
+  #      icon: film
+  #      icon_pack: fas
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
