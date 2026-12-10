@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Lachlan Webb
+title: Dr Lachlan Webb
 
 # Name pronunciation (optional)
 name_pronunciation: ''
@@ -157,9 +157,9 @@ social:
   - icon: twitter
     icon_pack: fab
     link: https://twitter.com/FunctionOfL
-    label: Follow me on Twitter
-    display:
-      header: true
+    #label: Follow me on Twitter
+    #display:
+    #  header: true
   - icon: google-scholar # Alternatively, use `google-scholar` icon from `ai` icon pack
     icon_pack: ai
     link: https://scholar.google.com/citations?hl=en&user=FGaF4rcAAAAJ&view_op=list_works
@@ -169,6 +169,9 @@ social:
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/lachlan-webb-0b300518b/
+    label: Follow me on LinkedIn
+    display:
+      header: true
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
